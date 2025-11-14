@@ -8,6 +8,8 @@ import shareRoute from '../routes/shareRoute.js'
 //import {errorHandler} from '../middlewares/errorMiddleware'
 //import rateLimiter from '../middlewares/rateLimiter'
 import type { Request, Response } from 'express'
+import * as dotenv from 'dotenv'
+dotenv.config()
 
 
 const app = express()
@@ -20,7 +22,7 @@ app.use(morgan('dev'))
 //app.use(rateLimiter)
 
 
-app.get('/',(req: Request, res: Response)=>{res.send('aha woking')})
+app.get('/',(req: Request, res: Response)=>{res.status(200).json({message:'aha woking'})})
 
 app.use('/api/v1', authRoutes)
 app.use('/api/v1', fileRoute)

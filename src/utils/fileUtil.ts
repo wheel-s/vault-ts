@@ -1,14 +1,11 @@
 import fs from "fs";
 import path from 'path'
-import { fileURLToPath } from "url";
-import {dirname,} from "path";
 import { db } from "../config/db.js";
 import { files } from "../models/file.js";
 import { eq, and } from "drizzle-orm";
 
 
-const __filename = fileURLToPath(import.meta.url)
-const  __dirname = path.dirname(__filename)
+const  __dirname = path.resolve()
 const UPLOAD_DIR = path.join(__dirname, '../../uploads')
 
 

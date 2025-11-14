@@ -3,11 +3,11 @@
   "compilerOptions": {
     "baseUrl": ".",
     "target": "esnext",
-    "module": "nodenext",
+    "module": "esnext",
     "rootDir": "./src",
     "outDir": "./dist",
     "strict": true,
-    "moduleResolution": "nodenext",
+    "moduleResolution": "node",
     "esModuleInterop": true,
 
 
@@ -15,10 +15,10 @@
    
     // For nodejs:
     // "lib": ["esnext"],
-    // "types": ["node"],
+    //"types": ["node","vitest"],
     // and npm install -D @types/node
 
-    // Other Outputs
+    // Other Outputsq
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
