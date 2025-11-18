@@ -14,7 +14,7 @@ REDIS_URL = redis://localhost:6379
 MAX_FILE_FILE = 1003323
 USER_QUOTA = 10* 1024* 1024
  ```
-4. Run migrations ``` npm run db:generate && nom run db:migrate```
+4. Run migrations ``` npm run db:generate && npm run db:migrate```
 5. Start development server ``` npm run dev ```
 
 
