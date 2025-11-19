@@ -1,5 +1,5 @@
 # Vault-ts
-A modern, TypeScript-powered backend that simulates [StreamVault][https://github.com/wheel-s/Stream-Vault] platform - a secure vault system for orginizing and storing user-uploaded videos, image, and files.
+A modern, TypeScript-powered backend that simulates [StreamVault](https://github.com/wheel-s/Stream-Vault) platform - a secure vault system for orginizing and storing user-uploaded videos, image, and files.
 it uses Pg, Drizzle ORM, and node.js.
 
 ## ⛏️ Setup
